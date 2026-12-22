@@ -6,7 +6,7 @@
 
 # 👋 Hola, soy Arturo Chapid
 
-**Desarrollador Full Stack** · Automatización & Datos · Ipiales, Colombia
+**Desarrollador Full Stack** · Automatización & Datos · Pasto, Colombia
 
 Construyo soluciones web y automatizaciones que conectan datos, procesos y personas: de Google Apps Script y Python a SQL, Power Platform y la nube.
 
@@ -16,7 +16,7 @@ Construyo soluciones web y automatizaciones que conectan datos, procesos y perso
 - 🏢 **Actualmente**: Tecnólogo en Redes / Soporte Técnico en Fundación Conexión Salud (sep 2025 – actualidad), automatizando flujos con CommCare, Python, SQL y Power Platform.
 - 🎓 **Formación**: Tecnólogo en Gestión de Redes de Datos (SENA, 2023–2025) y Programación con Énfasis en Aplicaciones Web y Móviles (MisiónTIC – UNINORTE, 2022).
 - 🤝 **Abierto a oportunidades** como Desarrollador Full Stack, Analista de Datos o Automatización.
-- 📍 Ipiales, Nariño, Colombia — disponible para cambio de residencia.
+- 📍 Pasto, Colombia — disponible para cambio de residencia.
 - 📄 Más sobre mí: [portafolio y hoja de vida](https://hoja-de-vida-aqew.onrender.com/).
 
 ## 🛠 Lenguajes y herramientas
