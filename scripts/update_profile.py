@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Actualiza el bloque de diseño del README según el día y la hora.
+"""Actualiza el bloque de diseño (banner + saludo) del README según la hora.
 
 Uso:
     python scripts/update_profile.py
@@ -25,6 +25,7 @@ END = "<!-- DESIGN:END -->"
 
 DAY_KEYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 DESIGN_NAME_RE = re.compile(r"^[A-Za-z0-9_-]+$")
+DESIGN_EXTENSIONS = (".svg", ".png", ".jpg", ".jpeg", ".webp")
 
 
 def parse_hhmm(value: str) -> time:
@@ -46,15 +47,38 @@ def in_time_range(now: time, start: time, end: time) -> bool:
     return now >= start or now < end
 
 
-def validate_design(name: str, context: str) -> None:
+def resolve_design(name: str) -> Path | None:
+    """Devuelve el archivo del diseño si existe (svg, png, jpg, jpeg o webp)."""
+    if not isinstance(name, str) or not DESIGN_NAME_RE.match(name):
+        return None
+    for ext in DESIGN_EXTENSIONS:
+        candidate = DESIGNS_DIR / f"{name}{ext}"
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def available_designs() -> str:
+    names = sorted(
+        {
+            p.stem
+            for p in DESIGNS_DIR.iterdir()
+            if p.is_file() and p.suffix.lower() in DESIGN_EXTENSIONS
+        }
+    ) if DESIGNS_DIR.is_dir() else []
+    return ", ".join(names) or "(ninguno)"
+
+
+def validate_design(name: str, context: str) -> Path:
     if not isinstance(name, str) or not DESIGN_NAME_RE.match(name):
         raise SystemExit(f"{context}: nombre de diseño inválido {name!r}.")
-    if not (DESIGNS_DIR / f"{name}.svg").is_file():
-        disponibles = ", ".join(sorted(p.stem for p in DESIGNS_DIR.glob("*.svg")))
+    path = resolve_design(name)
+    if path is None:
         raise SystemExit(
-            f"{context}: no existe designs/{name}.svg. "
-            f"Diseños disponibles: {disponibles or '(ninguno)'}."
+            f"{context}: no existe ningún archivo designs/{name}.(svg|png|jpg|jpeg|webp). "
+            f"Diseños disponibles: {available_designs()}."
         )
+    return path
 
 
 def load_config() -> dict:
@@ -93,8 +117,7 @@ def load_timezone(name: str):
             return timezone.utc
         raise SystemExit(
             f"Zona horaria desconocida {name!r}. Usa una IANA válida "
-            "(ej. Europe/Madrid, America/Mexico_City, America/Bogota, "
-            "America/Argentina/Buenos_Aires, America/Lima, UTC). "
+            "(ej. America/Bogota, America/Mexico_City, Europe/Madrid, UTC). "
             "Si lo ejecutas en Windows y falla, instala tzdata con: pip install tzdata"
         ) from exc
 
@@ -126,13 +149,13 @@ def greeting_for(hour: int) -> str:
     return "🌙 Buenas noches"
 
 
-def render_block(design: str, greeting: str) -> str:
+def render_block(design_file: Path, greeting: str) -> str:
     return "\n".join(
         [
             START,
-            f'<img src="designs/{design}.svg" alt="Banner de perfil — diseño {design}" width="100%" />',
+            f'<img src="designs/{design_file.name}" alt="Banner de perfil" width="100%" />',
             "",
-            f"{greeting} · Diseño activo: **{design}**",
+            f'<p align="center">{greeting} · Bienvenido a mi perfil</p>',
             END,
         ]
     )
@@ -165,7 +188,10 @@ def main() -> None:
     else:
         now = datetime.now(tz)
 
-    design = choose_design(config, now)
+    design_name = choose_design(config, now)
+    design_file = resolve_design(design_name)
+    if design_file is None:  # ya validado en load_config, por seguridad
+        raise SystemExit(f"No se encontró el archivo del diseño {design_name!r}.")
     greeting = greeting_for(now.hour)
 
     if not README_PATH.is_file():
@@ -182,18 +208,23 @@ def main() -> None:
         )
 
     pattern = re.compile(re.escape(START) + r".*?" + re.escape(END), re.DOTALL)
-    new_text, count = pattern.subn(lambda _match: render_block(design, greeting), text, count=1)
+    new_text, count = pattern.subn(
+        lambda _match: render_block(design_file, greeting), text, count=1
+    )
     if count != 1:
         raise SystemExit("No se pudo reemplazar el bloque de diseño en README.md.")
 
     if new_text == text:
-        print(f"Sin cambios ({now:%Y-%m-%d %H:%M} {tz_name}): diseño={design}")
+        print(
+            f"Sin cambios ({now:%Y-%m-%d %H:%M} {tz_name}): "
+            f"banner={design_file.name}, saludo={greeting}"
+        )
         return
 
     README_PATH.write_text(new_text, encoding="utf-8", newline="\n")
     print(
         f"README.md actualizado ({now:%Y-%m-%d %H:%M} {tz_name}): "
-        f"diseño={design}, saludo={greeting}"
+        f"banner={design_file.name}, saludo={greeting}"
     )
 
 

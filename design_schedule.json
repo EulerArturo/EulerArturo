@@ -1,9 +1,5 @@
 {
-  "timezone": "Europe/Madrid",
-  "default": "aurora",
-  "rules": [
-    { "design": "sunset", "days": ["sat", "sun"] },
-    { "design": "ocean", "from": "20:00", "to": "07:00" },
-    { "design": "sunset", "from": "12:00", "to": "20:00" }
-  ]
+  "timezone": "America/Bogota",
+  "default": "banner",
+  "rules": []
 }
