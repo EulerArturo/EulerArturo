@@ -1,7 +1,7 @@
 <!-- DESIGN:START -->
-<img src="designs/aurora.svg" alt="Banner de perfil — diseño aurora" width="100%" />
+<img src="designs/sunset.svg" alt="Banner de perfil — diseño sunset" width="100%" />
 
-Diseño activo: **aurora**
+🌤️ Buenas tardes · Diseño activo: **sunset**
 <!-- DESIGN:END -->
 
 ## Sobre mí
