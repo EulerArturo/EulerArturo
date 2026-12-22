@@ -1,16 +1,32 @@
-## Hi there 👋
+<!-- DESIGN:START -->
+<img src="designs/aurora.svg" alt="Banner de perfil — diseño aurora" width="100%" />
 
-<!--
-**EulerArturo/EulerArturo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Diseño activo: **aurora**
+<!-- DESIGN:END -->
 
-Here are some ideas to get you started:
+## Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+¡Hola! 👋 Soy **Tu Nombre**, desarrollador y creador. Me gusta construir proyectos útiles y aprender cosas nuevas.
+
+- 🔭 Actualmente trabajando en: _tu proyecto actual_
+- 🌱 Aprendiendo: _algo nuevo_
+- 💬 Pregúntame sobre: _tus temas_
+- ⚡ Dato curioso: _algo sobre ti_
+
+## Tecnologías
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Estadísticas de GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=EulerArturo&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EulerArturo&layout=compact&theme=tokyonight" alt="Lenguajes más usados" height="165" />
+</p>
+
+## Conecta conmigo
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com)

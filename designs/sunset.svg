@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Banner de perfil con diseño atardecer">
+  <defs>
+    <linearGradient id="sunset-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1055"/>
+      <stop offset="0.55" stop-color="#c2416b"/>
+      <stop offset="1" stop-color="#ff8c42"/>
+    </linearGradient>
+    <radialGradient id="sunset-sun-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe29a" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#ffb347" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#sunset-sky)"/>
+  <circle cx="1030" cy="170" r="190" fill="url(#sunset-sun-glow)"/>
+  <circle cx="1030" cy="170" r="78" fill="#ffd166"/>
+  <path d="M0 285 L220 240 L430 275 L640 232 L880 278 L1080 244 L1280 280 L1280 320 L0 320 Z" fill="#1b0b3b" opacity="0.78"/>
+  <path d="M0 305 L300 272 L560 300 L820 266 L1080 302 L1280 284 L1280 320 L0 320 Z" fill="#10052a" opacity="0.92"/>
+  <text x="88" y="130" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="1">Tu Nombre</text>
+  <text x="88" y="178" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#ffe8d6">Desarrollador · Creador · Aprendiz</text>
+  <text x="88" y="226" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#ffd166" letter-spacing="3">@EulerArturo</text>
+</svg>

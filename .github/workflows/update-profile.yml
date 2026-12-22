@@ -1,0 +1,49 @@
+name: Actualizar diseño del perfil
+
+on:
+  schedule:
+    # Cada hora en el minuto 17 (UTC). GitHub puede retrasar las ejecuciones en horas pico.
+    - cron: "17 * * * *"
+  workflow_dispatch: # botón "Run workflow" para probar a mano
+  push:
+    paths:
+      - "README.md"
+      - "design_schedule.json"
+      - "designs/**"
+      - "scripts/update_profile.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-diseno-perfil
+  cancel-in-progress: true
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Elegir diseño según día y hora
+        run: python scripts/update_profile.py
+
+      - name: Guardar cambios (si los hay)
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "El diseño no ha cambiado; no se crea commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: actualizar diseño del perfil"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push

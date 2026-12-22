@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Banner de perfil con diseño océano">
+  <defs>
+    <linearGradient id="ocean-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.5" stop-color="#0c4a6e"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <radialGradient id="ocean-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#ocean-bg)"/>
+  <circle cx="1080" cy="70" r="220" fill="url(#ocean-glow)"/>
+  <path d="M0 268 C160 238 320 296 480 266 C640 238 800 296 960 266 C1120 238 1200 270 1280 254 L1280 320 L0 320 Z" fill="#0ea5e9" opacity="0.30"/>
+  <path d="M0 288 C180 262 340 312 520 286 C700 262 860 312 1040 286 C1160 270 1230 292 1280 282 L1280 320 L0 320 Z" fill="#14b8a6" opacity="0.32"/>
+  <path d="M0 304 C200 284 380 322 580 302 C780 284 940 322 1120 302 C1200 294 1250 306 1280 300 L1280 320 L0 320 Z" fill="#042f2e" opacity="0.90"/>
+  <text x="640" y="150" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="1">Tu Nombre</text>
+  <text x="640" y="200" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#bae6fd">Desarrollador · Creador · Aprendiz</text>
+  <text x="640" y="252" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#5eead4" letter-spacing="3">@EulerArturo</text>
+</svg>
