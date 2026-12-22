@@ -1,7 +1,7 @@
 <!-- DESIGN:START -->
-<img src="designs/sunset.svg" alt="Banner de perfil — diseño sunset" width="100%" />
+<img src="designs/ocean.svg" alt="Banner de perfil — diseño ocean" width="100%" />
 
-🌤️ Buenas tardes · Diseño activo: **sunset**
+🌙 Buenas noches · Diseño activo: **ocean**
 <!-- DESIGN:END -->
 
 ## Sobre mí
