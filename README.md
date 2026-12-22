@@ -4,19 +4,20 @@
 <p align="center">🌤️ Buenas tardes · Bienvenido a mi perfil</p>
 <!-- DESIGN:END -->
 
-# 👋 Hola, soy Arturo Chapid
+# 👋 Hola, soy Euler Arturo Chapid
 
-**Desarrollador Full Stack** · Automatización & Datos · Pasto, Colombia
+**IT & Automation Developer | Full Stack & Datos** · Pasto, Colombia
 
-Construyo soluciones web y automatizaciones que conectan datos, procesos y personas: de Google Apps Script y Python, MYSQL.
+Construyo soluciones web y automatizaciones que conectan datos, procesos y personas con Google Apps Script, Python y MySQL.
 
 ## 🚀 Sobre mí
 
-- 💻 **Desarrollador Full Stack** con enfoque en automatización de procesos, integración de datos y desarrollo de herramientas internas.
-- 🏢 **Actualmente**: Tecnólogo en Redes / Soporte Técnico en Fundación Conexión Salud (sep 2025 – actualidad), automatizando flujos con Python, SQL y Apps Script.
+- 💻 **IT & Automation Developer | Full Stack & Datos**, con enfoque en automatización de procesos, integración de datos y desarrollo de herramientas internas.
+- 🏢 **Actualmente**: Auxiliar área IT / Soporte Técnico y Redes en Fundación Conexión Salud (sep 2025 – actualidad).
+- 📊 **Impacto**: administro la infraestructura IT de 8 sedes regionales, desarrollo herramientas internas en Google Apps Script/Sheets (como el inventario de +300 activos) y automatizo procesos con Python y SQL.
 - 🎓 **Formación**: Tecnólogo en Gestión de Redes de Datos (SENA, 2023–2025) y Programación con Énfasis en Aplicaciones Web y Móviles (MisiónTIC – UNINORTE, 2022).
-- 🤝 **Abierto a oportunidades** como Desarrollador Full Stack, Analista de Datos o Automatización.
-- 📍 Pasto, Colombia — disponible para cambio de residencia.
+- 🤝 **Abierto a oportunidades** como IT & Automation Developer | Full Stack & Datos.
+- 📍 Pasto, Colombia — disponible para trabajo remoto o cambio de residencia.
 - 📄 Más sobre mí: [portafolio y hoja de vida](https://hoja-de-vida-aqew.onrender.com/).
 
 ## 🛠 Lenguajes y herramientas
@@ -84,8 +85,8 @@ Herramienta automatizada para la extracción de datos asistenciales, el procesam
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EulerArturo&show_icons=true&theme=tokyonight&locale=es&hide_border=true" alt="Estadísticas de GitHub de Arturo Chapid" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EulerArturo&layout=compact&theme=tokyonight&locale=es&hide_border=true&langs_count=8" alt="Lenguajes más usados por Arturo Chapid" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EulerArturo&show_icons=true&theme=tokyonight&locale=es&hide_border=true" alt="Estadísticas de GitHub de Euler Arturo Chapid" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EulerArturo&layout=compact&theme=tokyonight&locale=es&hide_border=true&langs_count=8" alt="Lenguajes más usados por Euler Arturo Chapid" />
 </p>
 
 ## 🔗 Conecta conmigo
