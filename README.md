@@ -8,12 +8,12 @@
 
 **Desarrollador Full Stack** · Automatización & Datos · Pasto, Colombia
 
-Construyo soluciones web y automatizaciones que conectan datos, procesos y personas: de Google Apps Script y Python a SQL, Power Platform y la nube.
+Construyo soluciones web y automatizaciones que conectan datos, procesos y personas: de Google Apps Script y Python, MYSQL.
 
 ## 🚀 Sobre mí
 
 - 💻 **Desarrollador Full Stack** con enfoque en automatización de procesos, integración de datos y desarrollo de herramientas internas.
-- 🏢 **Actualmente**: Tecnólogo en Redes / Soporte Técnico en Fundación Conexión Salud (sep 2025 – actualidad), automatizando flujos con CommCare, Python, SQL y Power Platform.
+- 🏢 **Actualmente**: Tecnólogo en Redes / Soporte Técnico en Fundación Conexión Salud (sep 2025 – actualidad), automatizando flujos con Python, SQL y Apps Script.
 - 🎓 **Formación**: Tecnólogo en Gestión de Redes de Datos (SENA, 2023–2025) y Programación con Énfasis en Aplicaciones Web y Móviles (MisiónTIC – UNINORTE, 2022).
 - 🤝 **Abierto a oportunidades** como Desarrollador Full Stack, Analista de Datos o Automatización.
 - 📍 Pasto, Colombia — disponible para cambio de residencia.
@@ -28,14 +28,12 @@ Construyo soluciones web y automatizaciones que conectan datos, procesos y perso
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Excel avanzado](https://img.shields.io/badge/Excel_avanzado-217346?style=for-the-badge&logoColor=white)
-![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logoColor=white)
 
 **Automatización & Low-Code**
 
 ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logoColor=white)
 ![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logoColor=white)
-![CommCare](https://img.shields.io/badge/CommCare-0F766E?style=for-the-badge&logoColor=white)
 
 **Desarrollo & Infraestructura**
 
