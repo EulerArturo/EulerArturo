@@ -50,14 +50,6 @@ Construyo soluciones web y automatizaciones que conectan datos, procesos y perso
 
 ## 📌 Proyectos destacados
 
-### 🗂️ Mapeo de Activos de Hardware
-
-Herramienta web para el registro, mapeo y trazabilidad de activos de hardware en tiempo real. Integra control de concurrencia (`LockService`), generación de hojas de vida técnicas, control de responsables y carga de evidencias multimedia en Google Drive.
-
-**Stack:** `Google Apps Script` · `JavaScript` · `Google Drive API` · `Google Sheets API`
-
-[Ver repositorio →](https://github.com/EulerArturo/Google-Sheets-Active-Assets-Mapping-Tool)
-
 ### 💻 Sistema de Control y Hojas de Vida de Equipos de Cómputo
 
 Plataforma web para la creación, consulta y actualización de hojas de vida técnicas de equipos de cómputo: registro de componentes de hardware, asignación de responsables, gestión de estados operativos y vinculación automática de documentación técnica en Google Drive.
@@ -74,13 +66,21 @@ Aplicación web integral para digitalizar, registrar y controlar órdenes en lab
 
 [Ver repositorio →](https://github.com/EulerArturo/Sistema-de-Gesti-n-de-rdenes-pticas-Google-Apps-Script-JS-ES6-Google-Sheets-API-HTML5-CSS3)
 
-### 📄 Sistema de Generación de Certificados RIPS
+### 🌐 Portafolio Web Personal
 
-Herramienta automatizada para la extracción de datos asistenciales, el procesamiento de registros RIPS y la generación dinámica de certificados médicos en PDF. Optimiza plantillas con etiquetas personalizadas e integra envío automático o almacenamiento en Google Drive.
+Aplicación web desarrollada con Flask, Jinja2 y Tailwind CSS: portafolio profesional, hoja de vida imprimible y formulario de contacto con envío de correos mediante Resend. Desplegada en Render.
 
-**Stack:** `Google Apps Script` · `JavaScript` · `Google Docs API` · `Google Sheets API`
+**Stack:** `Python` · `Flask` · `Jinja2` · `Tailwind CSS` · `JavaScript`
 
-[Ver repositorio →](https://github.com/EulerArturo/Sistema-de-Generaci-n-de-Certificados-rips-en-Google-Apps-Script)
+[Ver repositorio →](https://github.com/EulerArturo/Hoja-de-vida) · [Ver demo →](https://hoja-de-vida-aqew.onrender.com/)
+
+### 🎫 Sistema de Gestión de Tickets (ITSM)
+
+Sistema de mesa de ayuda desarrollado con Django y PostgreSQL: creación y asignación de tickets, priorización por urgencia e impacto, estados, comentarios, adjuntos, historial de cambios, dashboard con exportación CSV y notificaciones por correo.
+
+**Stack:** `Python` · `Django` · `PostgreSQL` · `HTML` · `CSS`
+
+[Ver repositorio →](https://github.com/EulerArturo/tickets)
 
 ## 📊 Estadísticas de GitHub
 
