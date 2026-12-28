@@ -1,7 +1,7 @@
 <!-- DESIGN:START -->
 <img src="designs/banner.jpeg" alt="Banner de perfil" width="100%" />
 
-<p align="center">🌙 Buenas noches · Bienvenido a mi perfil</p>
+<p align="center">☀️ Buenos días · Bienvenido a mi perfil</p>
 <!-- DESIGN:END -->
 
 # 👋 Hola, soy Euler Arturo Chapid
